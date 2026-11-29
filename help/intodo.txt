@@ -1,0 +1,41 @@
+
+TODO APPLICATION - TODO LIST COMMANDS
+=====================================
+Tasks:
+
+COMMAND                              SHORTCUT                 DESCRIPTION
+--------------------------------------------------------------------------------------------
+show tasks                           sh t                     Display all tasks
+show task <index>                    sh t <index>             Display a specific task
+show tasks complete                  sh tc                    Display completed tasks
+show tasks incomplete                sh ti                    Display incomplete tasks
+show tasks high                      sh th                    Display high priority tasks
+show tasks medium                    sh tm                    Display medium priority tasks
+show tasks low                       sh tl                    Display low priority tasks
+
+Task Manipulation:
+
+COMMAND                                         SHORTCUT                           DESCRIPTION
+--------------------------------------------------------------------------------------------------------------------------------
+new task <title>                                new t <title>                      Create a low priority task
+new task <title> <priority>                     new t <title> <priority>           Create a task with a specified priority
+new task <title> <priority> <date>              new t <title> <priority> <date>    Create a task with a priority and due date
+
+alter task <index> set title <title>            a tt <index> <title>               Change a task's title
+alter task <index> set priority <priority>      a tp <index> <priority>            Change a task's priority
+alter task <index> set duedate <date>           a td <index> <date>                Change a task's due date
+
+remove task <index>                             rm t <index>                       Remove a task
+remove task complete                            rm tc                              Remove all completed tasks
+
+mark complete <index>                           m c <index>                        Mark a task as complete
+mark incomplete <index>                         m i <index>                        Mark a task as incomplete
+
+General:
+
+COMMAND                              SHORTCUT                 DESCRIPTION
+-----------------------------------------------------------------------------------------
+back                                 b                        Return to home
+help                                 h                        Display help
+version                              v                        Display application version
+quit                                 q                        Exit the application

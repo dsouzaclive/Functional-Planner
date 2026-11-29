@@ -1,0 +1,21 @@
+
+TODO APPLICATION - HOME COMMANDS
+================================
+Todo List:
+
+COMMAND                              SHORTCUT                  DESCRIPTION
+-----------------------------------------------------------------------------------------
+show todoLists                       sh l                      Display all todo lists
+new todoList <name>                  new l <name>              Create a new todo list
+use <name>                           -                         Open a todo list
+remove todoList <name>               rm l <name>               Remove a todo list
+duplicate todoList <name1> <name2>   dup l <name1> <name2>     Duplicate a todo list
+rename todoList <old> <new>          rn l <old> <new>          Rename a todo list
+
+General:
+
+COMMAND                              SHORTCUT                 DESCRIPTION
+-----------------------------------------------------------------------------------------
+help                                 h                        Display help
+version                              v                        Display application version
+quit                                 q                        Exit the application
